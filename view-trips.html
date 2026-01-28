@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>View Trips</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">TripPlanner</div>
+  <div class="nav-actions">
+    <a href="dashboard.html" class="nav-btn">Dashboard</a>
+    <a href="create-trip.html" class="nav-btn">Create Trip</a>
+    <button class="nav-btn register" onclick="logout()">Logout</button>
+  </div>
+</nav>
+
+<section class="trips-page">
+  <h2 class="section-title">Upcoming Trips</h2>
+  <div class="trip-grid" id="upcomingTrips"></div>
+
+  <h2 class="section-title">Past Trips</h2>
+  <div class="trip-grid" id="pastTrips"></div>
+</section>
+
+
+<section class="trip-actions" id="tripActions" style="display:none;">
+  <h2 class="share-title">Share Selected Trip</h2>
+
+  <div class="share-card">
+    <input
+      type="email"
+      id="collabEmail"
+      placeholder="Collaborator email"
+    >
+
+    <select id="collabRole">
+      <option value="viewer">Viewer</option>
+      <option value="editor">Editor</option>
+    </select>
+
+    <button onclick="shareTrip()">Share Trip</button>
+  </div>
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html>

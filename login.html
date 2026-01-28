@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+
+  <nav class="navbar">
+    <div class="logo">TripPlanner</div>
+
+    <div class="nav-actions">
+    <a href="index.html" class="nav-btn">Home</a>
+  </div>
+  </nav>
+
+  <div class="auth-container">
+    <h2>Login</h2>
+    <input type="email" id="loginEmail" placeholder="Email">
+    <input type="password" id="loginPassword" placeholder="Password">
+
+      <p id="loginError" class="error"></p>
+    <button class="auth-btn" onclick="login()">Login</button>
+
+    <p>
+      New user?
+      <a href="register.html">Register here</a>
+    </p>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>

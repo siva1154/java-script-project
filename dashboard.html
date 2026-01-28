@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">TripPlanner</div>
+
+  <div class="nav-actions">
+    <a href="create-trip.html" class="nav-btn">Trip Management</a>
+    <a href="checklist.html" class="nav-btn">Checklist</a>
+    <a href="view-trips.html" class="nav-btn">Collaboration</a>
+    <a href="notifications.html" class="nav-btn notification-link">
+  Notifications
+  <span id="notificationBadge" class="notification-badge" style="display:none;">0</span>
+</a>
+
+        <button class="nav-btn register" onclick="logout()">Logout</button>
+
+  </div>
+</nav>
+
+<!-- DASHBOARD HERO -->
+<section class="dashboard-home">
+  <div class="home-content">
+    <h1>Your Travel Dashboard</h1>
+    <p>Manage trips, tasks, and travel together</p>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

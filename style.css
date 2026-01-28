@@ -1,0 +1,491 @@
+/* ========================= */
+/* RESET + BASE */
+/* ========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+  min-height: 100vh;
+  color: #222;
+}
+
+/* ========================= */
+/* NAVBAR – COLORFUL */
+/* ========================= */
+
+.navbar {
+  height: 70px;
+  background: linear-gradient(90deg, #ff512f, #f09819);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.nav-actions {
+  display: flex;
+  gap: 16px;
+}
+
+.nav-btn {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  padding: 10px 18px;
+  border-radius: 25px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.nav-btn:hover {
+  background: rgba(255,255,255,0.25);
+  transform: translateY(-2px);
+}
+
+.nav-btn.register {
+  background: white;
+  color: #ff512f;
+  font-weight: 700;
+}
+
+/* ========================= */
+/* HOME / DASHBOARD */
+/* ========================= */
+
+.home,
+.dashboard-home {
+  height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"); background-size: cover; background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-top: 70px;
+}
+
+.home-content {
+  color: white;
+  max-width: 650px;
+}
+
+.home-content h1 {
+  font-size: 56px;
+  font-weight: 900;
+  margin-bottom: 14px;
+}
+
+.home-content p {
+  font-size: 20px;
+  opacity: 0.95;
+}
+
+/* ========================= */
+/* AUTH PAGES */
+/* ========================= */
+
+.auth-body {
+  background: linear-gradient(135deg, #9563f2, #87e3c6);
+}
+
+.auth-container {
+  margin: 140px auto;
+  width: 380px;
+  background: white;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+  text-align: center;
+}
+
+.auth-container h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.auth-container input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 14px;
+  border-radius: 12px;
+  border: 2px solid #eee;
+  font-size: 15px;
+}
+
+.auth-btn {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #ff512f, #f09819);
+  border: none;
+  border-radius: 30px;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.error {
+  color: #ff3b3b;
+  margin-bottom: 10px;
+}
+
+/* ========================= */
+/* TRIPS PAGE */
+/* ========================= */
+
+.trips-page {
+  padding: 120px 50px 50px;
+}
+
+.section-title {
+  font-size: 30px;
+  font-weight: 900;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* GRID */
+.trip-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+/* ========================= */
+/* TRIP CARDS – FUN */
+/* ========================= */
+
+.trip-card {
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.trip-card:hover {
+  transform: scale(1.04) rotate(-1deg);
+  box-shadow: 0 30px 50px rgba(0,0,0,0.25);
+}
+
+.trip-card h3 {
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.trip-card p {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Selected */
+.trip-card.selected {
+  outline: 4px solid #ff512f;
+}
+
+/* Shared */
+.trip-card.shared {
+  background: linear-gradient(135deg, #c2e9fb, #a1c4fd);
+}
+
+.shared-info {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+.shared-badge {
+  background: #185a9d;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.shared-by {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* ========================= */
+/* CHECKLIST */
+/* ========================= */
+
+.checklist-page {
+  padding: 120px 40px;
+}
+
+.checklist-add {
+  display: flex;
+  gap: 12px;
+  max-width: 550px;
+  margin-bottom: 25px;
+}
+
+.checklist-add input {
+  flex: 1;
+  padding: 14px;
+  border-radius: 16px;
+  border: 2px solid #ddd;
+}
+
+.checklist-add button {
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  border: none;
+  padding: 14px 22px;
+  border-radius: 20px;
+  color: white;
+  font-weight: 700;
+}
+
+.checklist-item {
+  background: white;
+  padding: 18px 20px;
+  border-radius: 18px;
+  margin-bottom: 14px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+  display: flex;
+  justify-content: space-between;
+}
+
+.checklist-item.completed {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+/* ========================= */
+/* NOTIFICATIONS – COLORFUL */
+/* ========================= */
+
+.notifications-page {
+  padding: 120px 40px;
+}
+
+.notification-item {
+  background: linear-gradient(135deg, #fdfcfb, #e2d1c3);
+  padding: 22px;
+  border-radius: 20px;
+  margin-bottom: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 20px 35px rgba(0,0,0,0.18);
+}
+
+.notification-item.unread {
+  border-left: 8px solid #ff512f;
+}
+
+.notification-content p {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.notification-content small {
+  font-size: 12px;
+  color: #555;
+}
+
+.delete-notification {
+  background: #ff3b3b;
+  border: none;
+  color: white;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* ========================= */
+/* BADGE */
+/* ========================= */
+
+.notification-link {
+  position: relative;
+}
+
+.notification-badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background: #ff3b3b;
+  color: white;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 4px 8px;
+  border-radius: 50%;
+}
+
+
+/* ========================= */
+/* SHARE TRIP – MODERN CARD */
+/* ========================= */
+
+.trip-actions {
+  margin: 60px auto;
+  max-width: 520px;
+  background: linear-gradient(135deg, #ffffff, #f7f7f7);
+  padding: 30px;
+  border-radius: 24px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+  text-align: center;
+  animation: slideUp 0.4s ease;
+}
+
+.share-title {
+  font-size: 26px;
+  font-weight: 900;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg, #ff512f, #f09819);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.share-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Input + Select */
+.share-card input,
+.share-card select {
+  padding: 14px 18px;
+  border-radius: 18px;
+  border: 2px solid #eee;
+  font-size: 15px;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+.share-card input:focus,
+.share-card select:focus {
+  outline: none;
+  border-color: #ff9800;
+  box-shadow: 0 0 0 4px rgba(255,152,0,0.2);
+}
+
+/* Share Button */
+.share-card button {
+  margin-top: 10px;
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #ff512f, #f09819);
+  color: white;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.share-card button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(255,81,47,0.45);
+}
+
+.share-card button:active {
+  transform: scale(0.97);
+}
+
+/* Animation */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================================= */
+/* MUTED AUTH THEME (LOGIN / REGISTER)
+/* ================================= */
+
+.auth-body {
+  background: linear-gradient(135deg, #e6e9f0, #eef1f5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Softer card */
+.auth-container {
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+  border-radius: 18px;
+  padding: 32px;
+}
+
+/* Heading */
+.auth-container h2 {
+  color: #333;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+/* Inputs */
+.auth-container input {
+  background: #f7f8fa;
+  border: 1.5px solid #ddd;
+  color: #333;
+}
+
+.auth-container input::placeholder {
+  color: #999;
+}
+
+.auth-container input:focus {
+  border-color: #ff9800;
+  background: #fff;
+}
+
+/* Button – calm gradient */
+.auth-btn {
+  background: linear-gradient(135deg, #ff9800, #ffc266);
+  color: #222;
+  box-shadow: 0 8px 20px rgba(255,152,0,0.25);
+}
+
+.auth-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 25px rgba(255,152,0,0.35);
+}
+
+/* Links */
+.auth-container a {
+  color: #ff9800;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-container a:hover {
+  text-decoration: underline;
+}
+
+/* Error */
+.auth-container .error {
+  color: #e53935;
+}

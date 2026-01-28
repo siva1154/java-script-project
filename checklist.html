@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checklist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">TripPlanner</div>
+  <div class="nav-actions">
+    <a href="dashboard.html" class="nav-btn">Dashboard</a>
+    <button class="nav-btn register" onclick="logout()">Logout</button>
+  </div>
+</nav>
+
+<section class="checklist-page">
+
+  <h2 class="section-title">My Checklist</h2>
+  <div class="checklist-add">
+    <input type="text" id="checklistInput" placeholder="Add new item">
+     
+    <button onclick="addChecklistItem()">Add</button>
+    <p id="checklistError" class="error"></p>
+  </div>
+  
+
+  <ul id="checklistItems" class="checklist-list"></ul>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
